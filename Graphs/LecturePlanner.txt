@@ -1,0 +1,25 @@
+1.  Introduction to Graph
+2.  BFS traversal
+3.  DFS traversal
+4.  Detect a Cycle Undirected Graph using BFS
+5.  Detect a Cycle Undirected Graph using DFS
+6.  Number of Islands
+7.  Rotting Oranges
+8.  Detect a Cycle Directed Graph using DFS
+9.  Topological Sorting =>DFS
+10. Course Schedule 1
+11. Course Schedule 2
+12. Flood Fill Algorithm
+13. Topological Sorting => Kahn's Algorithm
+14. Dijkstra's Algorithm => Single Source Sortest Path, non Negative, Faster, O(V)
+15. Bellaman Ford Algorithm => Single Source Sortest Path, Negative as Well, Slower, O(V.E)
+16. Prim's Algorithm => minimum Spanning Tree
+17. Disjoint Set Union => With Rank Size and Path compression
+18. Kruskal's Algorithm 
+19. Number of Proviences
+20. Min Cost to Connect All Points
+21. Cheapest Flights Within K Stops
+22. Bridge in Graph Using Tarjan's Algorithm => Critical Connections
+23. Articulation Point in Graph using Tarjan's Algorithm => Critical Points
+24. Strongly Connected Components (SCC) => Kosaraju's Algorithm
+25. Floyd Warshall Algorithm => All Pairs Shortest Path
